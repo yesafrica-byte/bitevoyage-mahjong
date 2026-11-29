@@ -4,7 +4,7 @@
   "short_name": "마작 Imperial",
   "lang": "ko",
   "description": "상하이 마작과 4인 AI 입문 마작",
-  "start_url": "./index.html",
+  "start_url": "./launch.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f2f5ef",
